@@ -1,0 +1,17 @@
+input {
+  margin: 10px;
+  width: 80px;
+  text-align: center;
+  outline: none;
+}
+
+.result {
+  width: 20%;
+  height: 20px;
+  padding: 5px 5px 5px 15px ;
+  color: #3d3d3d;
+  border-radius: 10px;
+  margin-top: 10px;
+  background-color: rgba(211, 211, 211, 0.3);
+  text-align: center;
+}
